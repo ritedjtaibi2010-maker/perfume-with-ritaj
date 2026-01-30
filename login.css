@@ -1,0 +1,56 @@
+.kifa{
+
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+justify-content: bas space-around;
+}
+.kifa{
+    list-style-type: none;
+}
+.kifa{
+
+    margin-right: 12px;
+}
+.kifa{
+margin-left: 30px;
+
+}
+input{
+    width: 50px;
+    height: 5px;
+}
+body{
+    background-color: bisque;
+}
+
+img{
+width: 900px;
+height: 900px;
+
+}
+animation{
+position: absolute;
+background-color: cornflowerblue;
+width: 900px;
+animation-name: div_animation;
+animation-iteration-count: infinite;
+}
+.Mily{
+    border-radius: 50%;
+}
+.rihame{
+display: flex;
+flex-wrap: wrap;
+gap: 15px;
+
+}
+.rihame img{
+width: 400px;
+   height: 400px;
+}
+.rasm img{
+
+width: 740px;
+height: 740px;
+}

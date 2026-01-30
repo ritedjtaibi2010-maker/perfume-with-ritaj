@@ -1,0 +1,162 @@
+.kifa{
+background-color: bisque;
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+justify-content: bas space-around;
+}
+.kifa{
+    list-style-type: none;
+}
+.kifa{
+
+    margin-right: 12px;
+}
+.kifa{
+margin-left: 30px;
+
+}
+input{
+    width: 50px;
+    height: 5px;
+}
+.nano{
+width: 200px;
+height: 200px;
+
+}
+body{
+margin: 0px;
+padding:0px ;
+font-family: Arial,  sans-serif;
+background-color:bisque;
+}
+.form{
+display: flex;
+flex-wrap: wrap;
+gap: 50px;
+}
+.form div{
+display: flex;
+flex-direction: column;
+width: 200px;
+}
+label{
+    color: black;
+    margin-bottom: 5px;
+padding-left: 10px;
+padding-right: 10px;
+letter-spacing: 2px;
+line-height: 2;
+}
+input,section{
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+}
+.form div{
+    width: 45%;
+}
+.kifa{
+     justify-content: bas space-around;
+}
+input{
+width: 5%;
+padding: 8px;
+margin-bottom: 12px;
+}
+.seso{
+
+    margin-left: 30px;
+    right: 110px;
+    width: 340px;
+ 
+}
+.nani{
+
+    width: 400px;
+height: 600px;
+
+}
+.nina{
+
+     width: 400px;
+height: 600px;
+}
+.nana{
+
+      width: 400px;
+height: 600px;
+}
+.neme{
+
+      width: 400px;
+height: 600px;
+}
+.loge{
+
+
+    width: 30px;
+padding: 200px;
+border-collapse: collapse;
+background-color: chocolate;
+}
+.lige{
+
+
+
+    
+    width: 30px;
+padding: 200px;
+border-collapse: collapse;
+background-color: pink;
+}
+.lege{
+
+
+    width: 30px;
+padding: 200px;
+border-collapse: collapse;
+background-color: antiquewhite;
+}
+.lage{
+
+
+    
+    width: 30px;
+padding: 200px;
+border-collapse: collapse;
+background-color:cadetblue;
+}
+.btn{
+background-color: green;
+color:black;
+padding: 10px 20px;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+font-size: 16px;
+}
+.btn:hover{
+
+background-color: #a8844a;
+
+}
+.btn{
+display: block;
+margin: auto;
+}
+.img{
+margin: auto;
+    display: block;
+    display: flex;
+}
+.gallery{
+display: flex;
+flex-wrap: wrap;
+gap: 15px;
+}
+.gallery img{
+width: 480px;
+   height: 700px;
+}
